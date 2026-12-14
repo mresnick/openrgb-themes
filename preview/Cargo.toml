@@ -1,0 +1,10 @@
+[package]
+name = "preview"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+wgpu = { version = "24", features = ["glsl"] }
+pollster = "0.4"
+png = "0.17"
+bytemuck = "1"
