@@ -8,7 +8,10 @@ every device shows its own part of one scene.
 |---|---|
 | Aurora | Slow green and violet curtains drifting across |
 | Breathing Palette | A calm violet, blue and pink gradient that gently breathes; its colours are at the top of the file |
+| Candy Cane | Slanted red, white and green stripes drifting past, with soft snow sparkles |
+| Christmas Lights | Strings of coloured bulbs with a gentle twinkle |
 | Ember | Smouldering reds with sparks drifting upwards |
+| Indigo Tide | Thick blue and purple waves rolling across each other |
 | Lava Lamp | Warm blobs rising, merging and sinking |
 | Matrix Rain | Green streaks falling down |
 | Nebula | Purple and blue gas clouds with twinkling stars |
