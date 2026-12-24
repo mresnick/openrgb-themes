@@ -29,6 +29,7 @@ void mainImage(out vec4 fragColor, in vec2 fragCoord)
 
     // White stripe at the end of each half, with edges softened over about a cell.
     float u = mod(x, half_);
+    if (u > COLOUR + 0.5 * WHITE) band = x < half_ ? green : red;  // change colour while fully white
     float w = smoothstep(COLOUR - 0.7, COLOUR + 0.7, u) * (1.0 - smoothstep(half_ - 0.7, half_, u));
     vec3 col = mix(band, white, w);
 
